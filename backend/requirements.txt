@@ -1,0 +1,41 @@
+
+# FastAPI & Server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Database
+sqlalchemy==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+psycopg2-binary==2.9.10
+greenlet==3.1.1
+
+# Validation & Serialization
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# Schwab API
+schwab-py==1.4.0
+httpx==0.28.1
+
+# Security
+cryptography==44.0.0
+python-jose[cryptography]==3.3.0
+
+# Scheduling (for background sync)
+apscheduler==3.11.0
+
+# Utilities
+python-dateutil==2.9.0.post0
+python-dotenv==1.0.1
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.2
+pytest-cov==6.0.0
+
+# Dev tools
+black==24.10.0
+ruff==0.8.6
+mypy==1.14.1

@@ -1,0 +1,118 @@
+xwheel/
+x├── backend/
+x│   ├── app/
+x│   │   ├── __init__.py
+x│   │   ├── main.py                      # FastAPI app entry point
+x│   │   ├── config.py                    # Settings & configuration
+x│   │   │
+x│   │   ├── api/
+x│   │   │   ├── __init__.py
+x│   │   │   ├── deps.py                  # Dependency injection
+x│   │   │   └── routes/
+x│   │   │       ├── __init__.py
+x│   │   │       ├── wheels.py
+x│   │   │       ├── trades.py
+x│   │   │       ├── aggregates.py
+x│   │   │       ├── connectors.py
+x│   │   │       └── settings.py
+x│   │   │
+x│   │   ├── models/
+x│   │   │   ├── __init__.py
+x│   │   │   ├── base.py                  # SQLAlchemy base
+x│   │   │   ├── wheel_cycle.py
+x│   │   │   ├── trade.py
+x│   │   │   ├── transaction.py
+x│   │   │   ├── position.py
+x│   │   │   ├── connector_config.py
+x│   │   │   ├── sync_log.py
+x│   │   │   ├── supporting.py
+x│   │   │   └── app_settings.py
+x│   │   │
+x│   │   ├── schemas/
+x│   │   │   ├── __init__.py
+x│   │   │   ├── wheel.py
+x│   │   │   ├── trade.py
+x│   │   │   ├── transaction.py
+x│   │   │   ├── aggregates.py
+x│   │   │   └── common.py
+x│   │   │
+x│   │   ├── services/
+x│   │   │   ├── __init__.py
+x│   │   │   ├── wheel_service.py
+x│   │   │   ├── trade_service.py
+x│   │   │   ├── transaction_service.py
+x│   │   │   ├── aggregate_service.py
+x│   │   │   ├── ingestion_service.py
+x│   │   │   └── sync_service.py
+x│   │   │
+x│   │   ├── connectors/
+x│   │   │   ├── __init__.py
+x│   │   │   ├── base.py                  # Abstract connector interface
+x│   │   │   ├── registry.py
+x│   │   │   ├── schwab.py
+x│   │   │   └── manual.py
+x│   │   │
+x│   │   ├── core/
+x│   │   │   ├── __init__.py
+x│   │   │   ├── database.py              # DB session management
+x│   │   │   └── security.py              # Token encryption
+x│   │   │
+x│   │   └── utils/
+x│   │       ├── __init__.py
+x│   │       ├── calculations.py          # P/L, return calculations
+x│   │       └── date_utils.py
+x│   │
+x│   ├── alembic/
+x│   │   ├── versions/
+x│   │   │   └── 001_initial_schema.py
+x│   │   ├── env.py
+x│   │   └── alembic.ini
+x│   │
+x│   ├── tests/
+│   │   ├── __init__.py
+│   │   ├── conftest.py
+│   │   ├── test_wheel_service.py
+│   │   ├── test_trade_service.py
+│   │   └── test_calculations.py
+│   │
+x│   ├── requirements.txt
+│   ├── pyproject.toml
+x│   └── .env.example
+x│
+├── frontend/
+│   ├── src/
+│   │   ├── app/
+│   │   │   ├── layout.tsx
+│   │   │   ├── page.tsx                 # Dashboard
+│   │   │   ├── wheels/
+│   │   │   │   └── page.tsx
+│   │   │   ├── reports/
+│   │   │   │   └── page.tsx
+│   │   │   └── settings/
+│   │   │       └── page.tsx
+│   │   │
+│   │   ├── components/
+│   │   │   ├── wheels/
+│   │   │   ├── shared/
+│   │   │   ├── dashboard/
+│   │   │   ├── reports/
+│   │   │   └── settings/
+│   │   │
+│   │   ├── lib/
+│   │   │   ├── api.ts                   # API client
+│   │   │   ├── utils.ts
+│   │   │   └── types.ts
+│   │   │
+│   │   └── hooks/
+│   │       ├── useWheels.ts
+│   │       ├── useTrades.ts
+│   │       └── useAggregates.ts
+│   │
+│   ├── package.json
+│   ├── tailwind.config.ts
+│   ├── tsconfig.json
+│   └── next.config.js
+│
+x├── docker-compose.yml                    # Local dev environment
+├── .gitignore
+x└── README.md
